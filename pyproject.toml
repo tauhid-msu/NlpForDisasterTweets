@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disaster-tweets"
+version = "0.1.0"
+description = "Hugging Face solution for Kaggle NLP with Disaster Tweets."
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=0.30.0",
+  "datasets>=2.19.0",
+  "evaluate>=0.4.2",
+  "emoji>=2.12.0",
+  "numpy>=1.26.0",
+  "pandas>=2.2.0",
+  "scikit-learn>=1.5.0",
+  "torch>=2.2.0",
+  "transformers>=4.41.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
